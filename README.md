@@ -2,129 +2,96 @@
 
 # 👨‍💻 Berat Ağca | Software Engineering Student
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=512BD4&center=true&vCenter=true&repeat=true&width=850&lines=.NET+%26+Java+Developer;Desktop+%26+Backend+Systems;Cross-Platform+Application+Development;Business-Oriented+Software+Development" alt="Berat Ağca: .NET and Java developer" />
 
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=512BD4&center=true&vCenter=true&repeat=true&width=850&lines=.NET+Developer;Desktop+%26+Backend+Systems;Cross-Platform+Application+Development;Business-Oriented+Software+Development" alt="Typing SVG" />
+### 🌐 [beratagca24-hash.github.io](https://beratagca24-hash.github.io)
 
 </div>
 
----
 [🇹🇷 Türkçe](README_TR.md)
+
 ## 🚀 About Me
 
-Software Engineering student focused on developing desktop, backend and cross-platform software systems using modern technologies.
+Software Engineering student at İstanbul Beykent University, building web, desktop and mobile applications with .NET and Java. My projects cover retail sales, inventory, reservations and restaurant ordering, from database design to the user interface.
 
-Currently interested in:
-
-- Desktop application development
-- Retail automation systems
-- Backend architectures
-- Cross-platform mobile applications
-- Computer graphics
-
-🌐 Portfolio:  
-https://beratagca24-hash.github.io *(In Development)*
+My portfolio site has the details of each project, my experience, certificates and CV (in Turkish).
 
 ---
 
 # 🚀 Featured Projects
 
+## ⚡ FlashForge
+
+Flash-sale and stock reservation system that never sells more than it has in stock.
+
+- Atomic stock reservation with a single conditional `UPDATE` in PostgreSQL
+- Idempotent requests, transactional outbox and payment reconciliation (payments are simulated)
+- Load test with 500 items and 2,000 concurrent requests: exactly 500 reservations, no overselling
+
+`Java` `Spring Boot` `PostgreSQL` `React` `TypeScript` `Docker`
+
+🔗 [Repository](https://github.com/beratagca24-hash/Flash-Forge) · [Details](https://beratagca24-hash.github.io/projeler/flashforge/)
+
+---
+
 ## 🛒 PcKod POS
 
-Offline-first retail and inventory management system built with .NET 8 & WPF.
+Offline-first desktop sales and inventory management system that works with barcode scanners and scales.
 
-### ✨ Features
+- Automatic parsing of EAN-13 scale barcodes
+- Inventory, wholesale and debt tracking, Excel reports
+- Business rules covered by 137 automated tests
 
-- Dynamic EAN-13 barcode parsing for industrial scales
-- Inventory, wholesale and debt tracking
-- Financial reporting with Excel export support
-- SQLite-based local architecture
-- Business-oriented desktop automation system
+`C#` `.NET 8` `WPF` `SQLite` `MVVM`
 
-### ⚙️ Technologies
-
-`C#` `WPF` `.NET 8` `SQLite` `ClosedXML`
-
-🔗 Repository:  
-https://github.com/beratagca24-hash/PcKod-POS
+🔗 [Details](https://beratagca24-hash.github.io/projeler/pckod-pos/)
 
 ---
 
-## 📱 CepKod POS
+## 🍽️ Marin
 
-Cross-platform mobile retail management application built with .NET MAUI.
+Multi-tenant restaurant platform where guests join a table by QR code, order from their own cart and split the bill item by item. Built by a team of two.
 
-### ✨ Features
+- Live waiter, kitchen and cashier screens over WebSocket
+- The same item can never be charged twice (payments are simulated)
 
-- Real-time barcode scanning
-- Offline-first architecture
-- Role-based authorization system
-- Financial dashboards & reporting
+`Java` `Spring Boot` `PostgreSQL` `React` `TypeScript` `WebSocket` `Docker`
 
-### ⚙️ Technologies
-
-`C#` `.NET MAUI` `SQLite` `ZXing` `SkiaSharp`
-
-🔗 Repository:  
-https://github.com/beratagca24-hash/seller_system
+🔗 [Details](https://beratagca24-hash.github.io/projeler/marin/)
 
 ---
 
-## 🪐 OpenGL Solar System
+## 🚗 Galerimden
 
-Interactive 3D graphics simulation developed with C++ & OpenGL.
+Inventory and appointment management for car dealerships with multiple branches.
 
-### ✨ Features
+- Appointment conflicts are prevented in the database with stored procedures
 
-- Hierarchical orbital mechanics simulation
-- Dynamic lighting system
-- FPS-style camera controls
-- Matrix transformation architecture
-- Real-time rendering systems
+`HTML` `CSS` `JavaScript` `SQL Server`
 
-### ⚙️ Technologies
-
-`C++` `OpenGL` `freeglut` `Computer Graphics`
-
-🔗 Repository:  
-https://github.com/beratagca24-hash/OpenGL-Solar-System
+🔗 [Repository](https://github.com/beratagca24-hash/Galerimden) · [Details](https://beratagca24-hash.github.io/projeler/galerimden/)
 
 ---
 
-## 🧠 KariyerCraft Web
+## 📂 Other Projects
 
-Scenario-based career discovery platform developed with a collaborative team workflow.
-
-### ✨ Features
-
-- Interactive career simulations
-- Behavioral analysis approach
-- Responsive modern interface
-- Team-based software development process
-
-### ⚙️ Technologies
-
-`Next.js` `React` `TypeScript` `Tailwind CSS`
-
-🔗 Repository:  
-https://github.com/KariyerCraft/career-craft
+- **CepKod POS:** cross-platform mobile retail management app. `C#` `.NET MAUI` `SQLite` · [Repository](https://github.com/beratagca24-hash/seller_system)
+- **OpenGL Solar System:** interactive 3D simulation with hierarchical orbits, dynamic lighting and a free camera. `C++` `OpenGL`
+- **KariyerCraft Web:** scenario-based career discovery platform, developed as a team. `Next.js` `React` `TypeScript`
 
 ---
 
 # 🛠 Technical Skills
 
-<div align="center">
-
 | Category | Technologies |
 |---|---|
-| **Languages** | C#, C++, SQL, JavaScript, Java, Python |
-| **Frameworks** | ASP.NET MVC, WPF, .NET MAUI, React, Next.js |
-| **Graphics & Math** | OpenGL, Vector Mathematics, Computer Graphics |
-| **Databases** | SQLite, SQL Server, MySQL |
+| **Languages** | C#, Java, C++, SQL, JavaScript, TypeScript, Python |
+| **Backend & Desktop** | ASP.NET Core, Entity Framework Core, Spring Boot, WPF, .NET MAUI |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Databases** | PostgreSQL, SQL Server, SQLite, MySQL |
+| **Graphics** | OpenGL |
 | **Software Concepts** | OOP, SOLID, Layered Architecture |
-| **Tools** | Git, Visual Studio, VS Code |
-
-</div>
+| **Tools** | Git, GitHub Actions, Docker, Visual Studio, VS Code |
 
 ---
 
@@ -139,14 +106,8 @@ https://github.com/KariyerCraft/career-craft
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF7A45?style=for-the-badge&logo=astro&logoColor=white)](https://beratagca24-hash.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berat-a%C4%9Fca-0a61a5342/)
-
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beratagca24@gmail.com)
 
 </div>
-
----
-
-<p align="center">
-<i>Focused on building maintainable and business-oriented software systems.</i>
-</p>
