@@ -98,7 +98,6 @@ Inventory and appointment management for car dealerships with multiple branches.
 # 🏅 Academic & Research Projects
 
 - TÜBİTAK 2209-A — Active Research Project
-- TÜBİTAK 2242 — Competition Project *(Evaluation Process)*
 
 ---
 

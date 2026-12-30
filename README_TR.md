@@ -98,7 +98,6 @@ Müşterilerin QR kodla masaya katılıp sipariş verdiği ve hesabı kalem baz�
 # 🏅 Akademik ve Araştırma Projeleri
 
 - TÜBİTAK 2209-A — Aktif Araştırma Projesi
-- TÜBİTAK 2242 — Yarışma Projesi *(Değerlendirme Sürecinde)*
 
 ---
 
